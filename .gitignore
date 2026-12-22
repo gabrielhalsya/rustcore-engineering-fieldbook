@@ -1,0 +1,36 @@
+# Rust build output
+**/target/
+# Commit Cargo.lock for deployable binaries when project policy calls for it.
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python validator artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Python environments and generated reports
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Rust / native build outputs from local example runs
+**/target/
+*.profraw
+
+# Local editor / tooling state
+.history/

@@ -1,0 +1,9 @@
+[package]
+name = "domain-crud-example"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+description = "Standard-library example of typed domain CRUD operations"
+
+[dependencies]
