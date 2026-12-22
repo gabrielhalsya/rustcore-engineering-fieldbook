@@ -46,12 +46,10 @@ Verify every material claim and report checks that were not run.
 ### Clone the repository
 
 ```sh
-git clone https://github.com/<OWNER>/rustcore-engineering-fieldbook.git
+git clone https://github.com/gabrielhalsya/rustcore-engineering-fieldbook.git
 cd rustcore-engineering-fieldbook
 python3 scripts/validate_skills.py
 ```
-
-Replace `<OWNER>` with the GitHub account or organization that owns the repository.
 
 ### Install the full skill suite
 
